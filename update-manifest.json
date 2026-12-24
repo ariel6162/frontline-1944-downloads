@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "releaseTitle": "חזית 1944 v1.0.0",
+  "releaseNotes": "גרסה ראשונה: משחק אסטרטגיה בזמן אמת במלחמת העולם השנייה — מצב סיפור עם 3 משימות וקרב פתוח.",
+  "apkUrl": "https://github.com/ariel6162/frontline-1944-downloads/releases/download/v1.0.0/frontline-1944-v1.0.0.apk",
+  "apkFileName": "frontline-1944-v1.0.0.apk",
+  "minAndroidSdk": 26,
+  "publishedAt": "2026-12-24T14:40:00Z"
+}
